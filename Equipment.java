@@ -36,4 +36,5 @@ public abstract class Equipment {
 
     public abstract double getExtraCharge();
 
+    public abstract String getTypeName();
 }
